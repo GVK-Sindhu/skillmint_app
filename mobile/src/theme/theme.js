@@ -1,0 +1,60 @@
+export const LIGHT_THEME = {
+  mode: 'light',
+  navy: '#1E3A6C',
+  navyDark: '#14284D',
+  mint: '#4CAF50',
+  mintSoft: '#E8F5E9',
+  gold: '#FFD700',
+  goldSoft: '#FFF8DB',
+  background: '#F7F9FC',
+  surface: '#FFFFFF',
+  surfaceAlt: '#EEF2F8',
+  text: '#1E293B',
+  secondaryText: '#64748B',
+  border: '#E2E8F0',
+  danger: '#DC2626',
+  dangerSoft: '#FEE2E2',
+  warning: '#D97706',
+  warningSoft: '#FEF3C7',
+  info: '#0284C7',
+  infoSoft: '#E0F2FE',
+};
+
+export const DARK_THEME = {
+  mode: 'dark',
+  navy: '#3B66B0',
+  navyDark: '#0F172A',
+  mint: '#58C45C',
+  mintSoft: '#16331B',
+  gold: '#FFD700',
+  goldSoft: '#3A3008',
+  background: '#0B1220',
+  surface: '#131E33',
+  surfaceAlt: '#1B2942',
+  text: '#F1F5F9',
+  secondaryText: '#94A3B8',
+  border: '#253552',
+  danger: '#EF4444',
+  dangerSoft: '#3B1219',
+  warning: '#F59E0B',
+  warningSoft: '#382509',
+  info: '#38BDF8',
+  infoSoft: '#0E2D45',
+};
+
+export const SPACING = {
+  xs: 4,
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  xxl: 24,
+};
+
+export const RADIUS = {
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 22,
+  pill: 999,
+};
